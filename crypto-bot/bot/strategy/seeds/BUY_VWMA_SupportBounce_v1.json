@@ -1,0 +1,12 @@
+{
+  "name": "BUY_VWMA_SupportBounce_v1",
+  "features": [
+    {"type": "EMA", "name": "vwma50", "params": {"period": 50}},
+    {"type": "RSI", "name": "rsi14", "params": {"period": 14}},
+    {"type": "SMA", "name": "willr", "params": {"period": 14}},
+    {"type": "ATR_NORM", "name": "atr_norm", "params": {"period": 14}}
+  ],
+  "buy_rule": "close > vwma50 AND rsi14 < 45 AND willr < -50 AND atr_norm < 0.04",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {"min_volume_quote": 45000}
+}

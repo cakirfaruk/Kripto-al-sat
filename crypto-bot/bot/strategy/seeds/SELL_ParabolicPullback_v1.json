@@ -1,0 +1,12 @@
+{
+  "name": "SELL_ParabolicPullback_v1",
+  "features": [
+    {"type": "EMA", "name": "ema21", "params": {"period": 21}},
+    {"type": "EMA", "name": "ema55", "params": {"period": 55}},
+    {"type": "RSI", "name": "rsi14", "params": {"period": 14}},
+    {"type": "OBV_SLOPE", "name": "obv_slope", "params": {}}
+  ],
+  "buy_rule": "TIMEOUT_20",
+  "sell_rule": "ema21 < ema55 OR (rsi14 > 60 AND obv_slope < 0)",
+  "filters": {}
+}

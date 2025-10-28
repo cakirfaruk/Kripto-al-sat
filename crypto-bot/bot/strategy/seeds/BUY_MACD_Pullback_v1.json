@@ -1,0 +1,12 @@
+{
+  "name": "BUY_MACD_Pullback_v1",
+  "features": [
+    {"type": "EMA", "name": "ema21", "params": {"period": 21}},
+    {"type": "EMA", "name": "ema55", "params": {"period": 55}},
+    {"type": "RSI", "name": "rsi14", "params": {"period": 14}},
+    {"type": "SMA", "name": "macd_hist", "params": {"period": 9}}
+  ],
+  "buy_rule": "rsi14 < 40 AND ema21 > ema55",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {}
+}

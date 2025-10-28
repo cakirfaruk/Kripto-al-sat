@@ -1,0 +1,11 @@
+{
+  "name": "SELL_RSI_Exhaustion_v1",
+  "features": [
+    {"type": "RSI", "name": "rsi14", "params": {"period": 14}},
+    {"type": "SMA", "name": "macd_hist", "params": {"period": 9}},
+    {"type": "SMA", "name": "mfi", "params": {"period": 14}}
+  ],
+  "buy_rule": "TIMEOUT_20",
+  "sell_rule": "rsi14 > 68 OR (macd_hist < 0 AND mfi > 70)",
+  "filters": {}
+}

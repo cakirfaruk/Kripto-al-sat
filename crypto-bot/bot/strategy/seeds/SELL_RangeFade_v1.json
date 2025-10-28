@@ -1,0 +1,10 @@
+{
+  "name": "SELL_RangeFade_v1",
+  "features": [
+    {"type": "BOLLINGER_POS", "name": "bb_pos", "params": {"period": 20, "num_std": 2.0}},
+    {"type": "ATR_NORM", "name": "atr_norm", "params": {"period": 14}}
+  ],
+  "buy_rule": "TIMEOUT_20",
+  "sell_rule": "bb_pos > 0.85 AND atr_norm < 0.02",
+  "filters": {}
+}

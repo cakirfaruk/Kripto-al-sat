@@ -1,0 +1,9 @@
+{
+  "name": "SELL_TrailingStop_ATR_v1",
+  "features": [
+    {"type": "ATR", "name": "atr14", "params": {"period": 14}}
+  ],
+  "buy_rule": "TIMEOUT_20",
+  "sell_rule": "TRAIL_ATR_3x OR TIMEOUT_20",
+  "filters": {}
+}
