@@ -1,0 +1,11 @@
+{
+  "name": "BUY_TrendBreak_RangeExp_v1",
+  "features": [
+    {"type": "DONCHIAN_BREAKOUT", "name": "breakout_high_55", "params": {"period": 55, "mode": "high"}},
+    {"type": "BOLLINGER_POS", "name": "bb_pos", "params": {"period": 20, "num_std": 2.0}},
+    {"type": "ATR_NORM", "name": "atr_norm", "params": {"period": 14}}
+  ],
+  "buy_rule": "breakout_high_55 AND bb_pos > 0.5 AND atr_norm > 0.015",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {"min_volume_quote": 40000}
+}

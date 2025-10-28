@@ -1,0 +1,11 @@
+{
+  "name": "BUY_BB_MeanRevert_v1",
+  "features": [
+    {"type": "BOLLINGER_POS", "name": "bb_pos", "params": {"period": 20, "num_std": 2.0}},
+    {"type": "ATR_NORM", "name": "atr_norm", "params": {"period": 14}},
+    {"type": "EMA", "name": "ema34", "params": {"period": 34}}
+  ],
+  "buy_rule": "bb_pos < -0.95 AND atr_norm > 0.02 AND ema34 > close",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {"min_volume_quote": 30000}
+}

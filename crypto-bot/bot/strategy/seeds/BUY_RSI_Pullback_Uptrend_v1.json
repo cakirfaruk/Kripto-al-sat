@@ -1,0 +1,12 @@
+{
+  "name": "BUY_RSI_Pullback_Uptrend_v1",
+  "features": [
+    {"type": "EMA", "name": "ema21", "params": {"period": 21}},
+    {"type": "EMA", "name": "ema55", "params": {"period": 55}},
+    {"type": "RSI", "name": "rsi14", "params": {"period": 14}},
+    {"type": "VOL_SURGE", "name": "vol_surge", "params": {"z": 1.5}}
+  ],
+  "buy_rule": "rsi14 < 32 AND ema21 > ema55 AND vol_surge",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {"min_volume_quote": 50000, "trend": "ema21 > ema55"}
+}

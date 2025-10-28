@@ -1,0 +1,10 @@
+{
+  "name": "SELL_Donch_Breakdown_v1",
+  "features": [
+    {"type": "DONCHIAN_BREAKOUT", "name": "donch20_low", "params": {"period": 20, "mode": "low"}},
+    {"type": "ATR", "name": "atr14", "params": {"period": 14}}
+  ],
+  "buy_rule": "TIMEOUT_20",
+  "sell_rule": "donch20_low AND atr14 > 20",
+  "filters": {}
+}

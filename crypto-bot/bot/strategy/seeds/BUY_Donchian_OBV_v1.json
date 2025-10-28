@@ -1,0 +1,11 @@
+{
+  "name": "BUY_Donchian_OBV_v1",
+  "features": [
+    {"type": "DONCHIAN_BREAKOUT", "name": "donch20_high", "params": {"period": 20, "mode": "high"}},
+    {"type": "OBV_SLOPE", "name": "obv_slope", "params": {}},
+    {"type": "ATR_NORM", "name": "atr_norm", "params": {"period": 14}}
+  ],
+  "buy_rule": "donch20_high AND obv_slope > 0",
+  "sell_rule": "TIMEOUT_20",
+  "filters": {"trend": "atr_norm < 0.05"}
+}
